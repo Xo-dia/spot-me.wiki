@@ -39,3 +39,5 @@ Les utilisateur pourrons :
 | Nom | Texte | 200 | Oui | Bowling des Dunes
 | Description | Texte | 2000 | Non | Super Bowling en famille
 | Image | texte | 60 | Non | Bla-bla-bla.png
+| Latitude | Décimal | 9,6 | Oui | 48.862725
+| Longitude | Décimal | 9,6 | Oui | 2.287592
