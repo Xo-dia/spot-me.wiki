@@ -51,11 +51,11 @@ Les utilisateur pourrons :
 ### Modèle physique des données
 ``` SQL
 CREATE TABLE t_spots(
-   spot_name VARCHAR(50),
-   spot_lat VARCHAR(50),
-   spot_lng VARCHAR(50),
-   spot_desc VARCHAR(50),
-   spot_img VARCHAR(50),
+   spot_name VARCHAR(200),
+   spot_lat DECIMAL(9,6),
+   spot_lng DECIMAL(9,6),
+   spot_desc VARCHAR(2000),
+   spot_img VARCHAR(60),
    PRIMARY KEY(spot_name, spot_lat, spot_lng)
 );
 ```
