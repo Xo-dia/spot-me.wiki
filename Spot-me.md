@@ -56,6 +56,6 @@ CREATE TABLE t_spots(
    spot_lng DECIMAL(9,6),
    spot_desc VARCHAR(2000),
    spot_img VARCHAR(60),
-   PRIMARY KEY(spot_name, spot_lat, spot_lng)
+   CONSTRAINT t_spots_pkey PRIMARY KEY(spot_name, spot_lat, spot_lng)
 );
 ```
