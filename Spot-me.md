@@ -28,3 +28,7 @@ Les utilisateur pourrons :
 - Gestion de projet
 - A partir du moment où des fonctionnalités sont détaillés: maquettage, charte graphique, (couleurs, iconographie, polices)
 
+## Conception et modelisation de la Base De Donnée
+
+### Dictionnaire de données
+
