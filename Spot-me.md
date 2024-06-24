@@ -28,7 +28,14 @@ Les utilisateur pourrons :
 - Gestion de projet
 - A partir du moment où des fonctionnalités sont détaillés: maquettage, charte graphique, (couleurs, iconographie, polices)
 
-## Conception et modelisation de la Base De Donnée
+## Conception et modélisation de la Base De Donnée
 
 ### Dictionnaire de données
 
+#### Entité :  spot
+
+| Attribut | Type | Longueur/précision | Obligatoire | Exemple
+| --- | --- | ---- | --- | --- |
+| Nom | Texte | 200 | Oui | Bowling des Dunes
+| Description | Texte | 2000 | Non | Super Bowling en famille
+| Image | texte | 60 | Non | Bla-bla-bla.png
