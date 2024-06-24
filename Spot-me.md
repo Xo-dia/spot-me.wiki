@@ -1,4 +1,6 @@
-A Project spot me
+Le chef d'œuvre n'est pas un concours de start-up, pas une innovation, pas non plus un produit fini, pas même un MVP. C'est plutôt un prototype 
+
+A Project spot-me
 
 Le projet sport me permet de géolocaliser des événement des bons plans des bonnes Tables pour les partager avec ma communauté. L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable. Cependant elle sera utilisable avec un ordinateur de bureau.
 
@@ -10,6 +12,7 @@ Les utilisateur pourrons :
 - Ajouter des spots (Spoter)
 - Modifier des spots (Spoter)
 - Supprimer des spots (Spoter)
+- Consulter ses propres spots (Spoter)
 - Accéder au spots des autre utilisateurs (Tout le monde)
 - Ajouter des spots en favoris (Spoter)
 - Retrouver des spots favoris (Spoter)
@@ -18,4 +21,10 @@ Les utilisateur pourrons :
 - Visiteur : un futur utilisateur (prospect) qui n'a pas créer de compte 
 - Anonyme : un utilisateur enregistrer qui n'est pas encore authentifier
 - Membre (Spoter): Utilisateur authentifier et qui partage ses spots.
+
+## Divers
+- Persona : utilisateur idéal avec son identité, culture, objectifs ( raison pour laquelle il utilise l'application) et frustrations
+- Benchmark, SNOT, MOSCOW
+- Gestion de projet
+- A partir du moment où des fonctionnalités sont détaillés: maquettage, charte graphique, (couleurs, iconographie, polices)
 
