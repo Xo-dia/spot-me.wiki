@@ -41,3 +41,9 @@ Les utilisateur pourrons :
 | Image | texte | 60 | Non | Bla-bla-bla.png
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725
 | **Longitude** | Décimal | 9,6 | Oui | 2.287592
+
+### Modele conceptuel des Données (MCD)
+![EA spot](https://github.com/DeHemCe/spot-me/assets/153816916/f56fa354-6d54-4088-8a18-af1dacecbbc7)
+
+### Modele conceptuel de Données Relationnels (MLD - R)
+![MLD spot](https://github.com/DeHemCe/spot-me/assets/153816916/46bee709-aff8-4d00-8dd1-283eb6453f6c)
