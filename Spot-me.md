@@ -49,7 +49,7 @@ Les utilisateur pourrons :
 ![MLD spot](https://github.com/DeHemCe/spot-me/assets/153816916/46bee709-aff8-4d00-8dd1-283eb6453f6c)
 
 ### Modèle physique des données
----
+``` SQL
 CREATE TABLE t_spots(
    spot_name VARCHAR(50),
    spot_lat VARCHAR(50),
@@ -58,5 +58,4 @@ CREATE TABLE t_spots(
    spot_img VARCHAR(50),
    PRIMARY KEY(spot_name, spot_lat, spot_lng)
 );
-
----
+```
