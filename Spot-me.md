@@ -1,6 +1,6 @@
 Le chef d'œuvre n'est pas un concours de start-up, pas une innovation, pas non plus un produit fini, pas même un MVP. C'est plutôt un prototype 
 
-A Project spot-me
+## A Project spot-me
 
 Le projet sport me permet de géolocaliser des événement des bons plans des bonnes Tables pour les partager avec ma communauté. L'application s'adresse au grand public et qui utilisera majoritairement son téléphone portable. Cependant elle sera utilisable avec un ordinateur de bureau.
 
