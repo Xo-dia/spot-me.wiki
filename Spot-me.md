@@ -41,6 +41,11 @@ Les utilisateur pourrons :
 | Image | texte | 60 finalement 41 | Non | Bla-bla-bla.png
 | **Latitude** | Décimal | 9,6 | Oui | 48.862725
 | **Longitude** | Décimal | 9,6 | Oui | 2.287592
+#### Entité : catégorie
+
+| Attribut | Type | Longueur/précision | Obligatoire | Exemple 
+| --- | --- | --- | --- | --- |
+| Nom | Texte | A00 | Oui | Restaurant
 
 ### Modèle conceptuel des Données (MCD)
 ![EA spot](https://github.com/DeHemCe/spot-me/assets/153816916/f56fa354-6d54-4088-8a18-af1dacecbbc7)
